@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+    /* Examples
+      const button = <button>hello</button>;
+      const paragraph = <p>This is a simple React example.</p>; 
+    * /
+
+    /* Lesson 1a & 1b
+    const div = (
+        <div>
+          <button>Good Job!</button>
+          <p>My name is Beatriz</p>
+        </div>
+      );
+    */
+
+    /* Lesson 1c
+    const div = (
+        <div>
+          <p>Cotton socks</p>
+          <p>Price: $10</p>
+          <button>Add to Cart</button>
+        </div>
+      );
+    */
+
+    /* Lesson 1d
+    const productCost = 10 + 8 * 2;
+    console.log(productCost);
+    */
+
+    /* Lesson 1e
+      const productCost = 10 + 8 * 2;
+
+      const paragraph = <p>Product cost: ${productCost}</p>;
+    */
+
+    /* Lesson 1f
+    const div = (
+      <div>
+        <p>Product cost: ${productCost}</p>
+        <p>Shipping cost: ${shippingCost}</p>
+        <p>Total cost: ${productCost + shippingCost}</p>
+        <button>Place your order</button>
+      </div>
+    );
+    */
+
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(div);
+    // o elemento do render vai alterando dependendo da lição
+    </script>
+  </body>
+</html>
